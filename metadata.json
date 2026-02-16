@@ -1,0 +1,7 @@
+{
+  "name": "AutoCut",
+  "description": "Intelligent audio diarization and segmentation tool. Record or upload audio, and AutoCut will separate speakers into distinct, merged audio tracks.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
